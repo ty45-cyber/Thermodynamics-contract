@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { connectWallet } from "../utils/ethers";
 import AgentCard from "../components/AgentCard";
-import "../styles/globals.css"; // Assumes default next.js styling setup
+
 
 export default function Home() {
   const [wallet, setWallet] = useState(null);
