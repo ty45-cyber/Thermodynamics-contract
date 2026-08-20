@@ -7,7 +7,7 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        0g: {
+        "0g": {
           dark: '#0a0a0a',
           accent: '#00ffcc',
           danger: '#ff3366'
